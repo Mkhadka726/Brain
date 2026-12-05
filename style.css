@@ -1,0 +1,119 @@
+
+/* Website colour palette */
+
+:root {
+    --paper: #f8f5eb;
+    --ink: #292d25;
+    --sage: #52674b;
+    --ochre: #b58c4d;
+    --clay: #8d5e62;
+}
+
+/* General website styling */
+
+body {
+    margin: 0;
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: Arial, sans-serif;
+}
+
+/* Website branding */
+
+header {
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 80px;
+    letter-spacing: -5px;
+    margin: 10px;
+}
+
+header p {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+/* Navigation menu */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 18px;
+    border-top: 1px solid #c8c8b8;
+    border-bottom: 1px solid #c8c8b8;
+}
+
+nav a {
+    color: var(--ink);
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--sage);
+    text-decoration: underline;
+}
+
+/* Main content */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+}
+
+/* Buttons */
+
+button {
+    background-color: var(--sage);
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #394b34;
+}
+
+/* Game collection */
+
+ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    background-color: #e0e6d5;
+    padding: 30px 20px;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    transition: transform 0.2s;
+}
+
+li:hover {
+    transform: translateY(-4px);
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #c8c8b8;
+}
